@@ -1,6 +1,6 @@
 {
-  "versao": "1.6",
-  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-1.6.exe",
-  "sha256": "796b9e2eaff7e3a9385d9e6de2606e22071e4e1fbd4742fe7ae2bf8de227ea3e",
-  "notas": "Versao 1.6: TRAVA de shader (compile uma vez antes de jogar), Enviar logs com numero de chamado + hash do zip e botao Copiar tudo, verificacao de atualizacao ao abrir, modo Maxima Qualidade em Full HD, DLSS automatico so nas RTX 30/40/50."
+  "versao": "1.7",
+  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-1.7.exe",
+  "sha256": "a16b9ec2ed0bee725731d7ccebe46ae03988b15637f2e003ac5596d2a9f49527",
+  "notas": "Versao 1.7: modo CACAR PROBLEMAS agora faz um teste de 5 minutos (contagem na tela) e, no fim, prepara o relatorio para o suporte automaticamente. Mantem a trava de shader e o Enviar logs com numero de chamado + hash + Copiar tudo."
 }
