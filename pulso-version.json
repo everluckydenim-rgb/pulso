@@ -1,0 +1,6 @@
+﻿{
+  "versao": "1.2",
+  "notas": "Modo MAXIMO DE FPS ajustado: geracao de quadros 2X e teto de 120 fps, para nao travar em placas de 8 GB.",
+  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher.exe",
+  "sha256": "a7fa6d81201e2f4ce16ec6e57c902854e91470107a3c9b4c930ba1f0571b23ee"
+}
