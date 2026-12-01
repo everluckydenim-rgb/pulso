@@ -2,5 +2,5 @@
   "versao": "1.8",
   "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-1.8.exe",
   "sha256": "370d65a3c2f6b5a3f8b990dc6306d1a074c0b6dfcd92c4be18e332d6d61fa682",
-  "notas": "Versao 1.8: correcao de tela preta em placas NVIDIA (um formato de view que a placa nao grava derrubava a GPU; agora o PULSO ignora o view em vez de perder a imagem). Mantem a trava de shader, o modo CACAR PROBLEMAS (teste de 5 min que envia o relatorio) e o Enviar logs com numero de chamado + hash + Copiar tudo."
+  "notas": "NOVIDADE 1.8:\n- Correcao da TELA PRETA em placas NVIDIA (RTX 2060 e afins): um formato de imagem que a placa nao grava derrubava a GPU. Agora o PULSO contorna e a imagem aparece.\n\nTambem nesta linha (1.5 a 1.7):\n- Trava de shader: compile uma vez antes de jogar (acaba o travao da 1a partida).\n- Modo CACAR PROBLEMAS: teste de 5 minutos que ja prepara o relatorio pro suporte.\n- Enviar logs com numero de chamado, codigo de seguranca do anexo e botao Copiar tudo."
 }
