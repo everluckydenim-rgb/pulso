@@ -1,6 +1,6 @@
 {
-  "versao": "1.7",
-  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-1.7.exe",
-  "sha256": "a16b9ec2ed0bee725731d7ccebe46ae03988b15637f2e003ac5596d2a9f49527",
-  "notas": "Versao 1.7: modo CACAR PROBLEMAS agora faz um teste de 5 minutos (contagem na tela) e, no fim, prepara o relatorio para o suporte automaticamente. Mantem a trava de shader e o Enviar logs com numero de chamado + hash + Copiar tudo."
+  "versao": "1.8",
+  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-1.8.exe",
+  "sha256": "370d65a3c2f6b5a3f8b990dc6306d1a074c0b6dfcd92c4be18e332d6d61fa682",
+  "notas": "Versao 1.8: correcao de tela preta em placas NVIDIA (um formato de view que a placa nao grava derrubava a GPU; agora o PULSO ignora o view em vez de perder a imagem). Mantem a trava de shader, o modo CACAR PROBLEMAS (teste de 5 min que envia o relatorio) e o Enviar logs com numero de chamado + hash + Copiar tudo."
 }
