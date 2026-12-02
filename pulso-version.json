@@ -1,6 +1,6 @@
 {
-  "versao": "1.8",
-  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-1.8.exe",
-  "sha256": "370d65a3c2f6b5a3f8b990dc6306d1a074c0b6dfcd92c4be18e332d6d61fa682",
-  "notas": "NOVIDADE 1.8:\n- Correcao da TELA PRETA em placas NVIDIA (RTX 2060 e afins): um formato de imagem que a placa nao grava derrubava a GPU. Agora o PULSO contorna e a imagem aparece.\n\nTambem nesta linha (1.5 a 1.7):\n- Trava de shader: compile uma vez antes de jogar (acaba o travao da 1a partida).\n- Modo CACAR PROBLEMAS: teste de 5 minutos que ja prepara o relatorio pro suporte.\n- Enviar logs com numero de chamado, codigo de seguranca do anexo e botao Copiar tudo."
+  "versao": "1.9",
+  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-1.9.exe",
+  "sha256": "36594969c74221c5c96958121437d9f9b89fcba84f29e72a2426435f9bf275be",
+  "notas": "NOVIDADE 1.9:\n- Visual novo.\n- Modos editaveis: ajuste cada modo e volte ao padrao quando quiser.\n- Teclas: tela para trocar as teclas do jogo.\n- \"Meu PC esta pronto?\": confere o computador antes de jogar.\n- MAXIMO DE FPS com a imagem original: nao diminui mais a resolucao da cena e usa geracao de quadros 2x.\n- Cerca de 3 ms a menos por quadro no nosso PC de teste (RTX 3060 Ti)."
 }

@@ -6,6 +6,15 @@ clicar em **Atualizar**.
 
 ---
 
+## 1.9
+- **Visual novo** do PULSO.
+- **Modos editáveis**: dá para ajustar cada modo e voltar ao padrão quando quiser.
+- **Teclas**: tela para trocar as teclas do jogo.
+- **Meu PC está pronto?**: confere o computador antes de jogar.
+- **Máximo de FPS com a imagem original**: não diminui mais a resolução da
+  cena e usa geração de quadros 2x.
+- Cerca de 3 ms a menos por quadro no nosso PC de teste (RTX 3060 Ti).
+
 ## 1.8
 - **Correção da tela preta em placas NVIDIA** (RTX 2060 e parecidas): um
   formato de imagem que a placa não consegue gravar derrubava a GPU e a cena
