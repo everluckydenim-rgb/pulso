@@ -1,6 +1,6 @@
 {
-  "versao": "1.9",
-  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-1.9.exe",
-  "sha256": "36594969c74221c5c96958121437d9f9b89fcba84f29e72a2426435f9bf275be",
-  "notas": "NOVIDADE 1.9:\n- Visual novo.\n- Modos editaveis: ajuste cada modo e volte ao padrao quando quiser.\n- Teclas: tela para trocar as teclas do jogo.\n- \"Meu PC esta pronto?\": confere o computador antes de jogar.\n- MAXIMO DE FPS com a imagem original: nao diminui mais a resolucao da cena e usa geracao de quadros 2x.\n- Cerca de 3 ms a menos por quadro no nosso PC de teste (RTX 3060 Ti)."
+  "versao": "2.0",
+  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-2.0.exe",
+  "sha256": "96531dfce86383b7400a785adc56ea65116386bc584518d864e5e0dc5ca7ae01",
+  "notas": "Versao 2.0: NOVO LAYOUT (editar cada modo, guia de controles com icones do Xbox + remapear teclas, painel 'Meu PC esta pronto?'). Correcoes dos relatorios: versao real do Windows no relatorio de suporte; o aviso de MEMORIA VIRTUAL baixa agora ensina o passo a passo para aumentar (era a causa do travamento por falta de memoria). Mantem a deteccao de placa, o modo recomendado, o FSR de reserva e o Resizable BAR."
 }
