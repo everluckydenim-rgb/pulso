@@ -1,6 +1,6 @@
 {
-  "versao": "2.0",
-  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-2.0.exe",
-  "sha256": "96531dfce86383b7400a785adc56ea65116386bc584518d864e5e0dc5ca7ae01",
-  "notas": "Versao 2.0: NOVO LAYOUT (editar cada modo, guia de controles com icones do Xbox + remapear teclas, painel 'Meu PC esta pronto?'). Correcoes dos relatorios: versao real do Windows no relatorio de suporte; o aviso de MEMORIA VIRTUAL baixa agora ensina o passo a passo para aumentar (era a causa do travamento por falta de memoria). Mantem a deteccao de placa, o modo recomendado, o FSR de reserva e o Resizable BAR."
+  "versao": "2.1",
+  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-2.1.exe",
+  "sha256": "bb25961bf19ed15cc81a44942541c5e866e33a61aa942b72697c582a5277f15d",
+  "notas": "Versao 2.1: mais estabilidade em PC apertado (quando falta memoria ao preparar o quadro, o PULSO libera memoria e tenta de novo em vez de fechar) e o arquivo de log passou a ter limite de tamanho. Mantem o novo layout, a correcao de tela preta NVIDIA, o aviso de memoria virtual com passo a passo e a deteccao de placa correta."
 }
