@@ -1,6 +1,6 @@
 {
-  "versao": "2.1",
-  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-2.1.exe",
-  "sha256": "bb25961bf19ed15cc81a44942541c5e866e33a61aa942b72697c582a5277f15d",
-  "notas": "Versao 2.1: mais estabilidade em PC apertado (quando falta memoria ao preparar o quadro, o PULSO libera memoria e tenta de novo em vez de fechar) e o arquivo de log passou a ter limite de tamanho. Mantem o novo layout, a correcao de tela preta NVIDIA, o aviso de memoria virtual com passo a passo e a deteccao de placa correta."
+  "versao": "2.2",
+  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-2.2.exe",
+  "sha256": "02031df87cb117b9c1acaf0f8ec08ca1a09fe9c10fc2f38746e9ee8b5509c3c7",
+  "notas": "Versao 2.2: freio de memoria (quando a placa transborda e o PC fica sem memoria o PULSO libera textura antes de o jogo fechar -- uma missao que fechava com erro de placa agora so fica lenta), despejo de textura nas placas de 8 GB ou menos (as travadas de cena cheia foram a zero no nosso PC de teste), correcao de um travamento ao copiar textura, botoes NOVO JOGO e CONTINUAR na tela inicial, botao Resetar config do jogo (config suja do titulo custava 70-104 ms por quadro; limpa, 62 ms), avisos honestos para placas AMD e Intel e etiqueta de impacto em cada opcao."
 }

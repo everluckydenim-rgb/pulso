@@ -6,6 +6,36 @@ clicar em **Atualizar**.
 
 ---
 
+## 2.2
+- **Freio de memória**: quando a placa já transbordou para a memória do PC e o
+  PC está no fim da memória dele, o PULSO libera textura na hora certa, antes
+  de o jogo fechar. Numa missão pesada do nosso PC de teste (RTX 3060 Ti de
+  8 GB) o jogo fechava com erro de placa; agora ele apenas fica lento, e lento
+  dá para jogar — fechado não.
+- **Despejo de textura nas placas de 8 GB ou menos**: as texturas que estão em
+  uso ficam na memória rápida da placa em vez de a placa jogar tudo misturado
+  para a memória do PC. No cenário de trânsito pesado as travadas de cena
+  cheia foram de 184 por sessão para **zero**, e o tempo da placa caiu de
+  76 ms para 55 ms por quadro. Sem textura aparecendo atrasada.
+- **Correção de travamento ao copiar textura**: certos formatos de textura
+  comprimida derrubavam a cópia; agora a cópia passa por um caminho seguro.
+- **NOVO JOGO e CONTINUAR**: a tela inicial mostra **CONTINUAR** quando já há
+  progresso salvo, e um botão **NOVO JOGO** ao lado. O novo jogo guarda o save
+  antigo numa cópia com data em vez de apagar.
+- **Resetar config do jogo** (em *Meu PC está pronto?*): o jogo salva as
+  configurações dele num arquivo próprio, e um arquivo sujo custava 70 a
+  104 ms por quadro com picos de 166; depois do reset, 62 ms com pico de 72 —
+  com a imagem num ajuste melhor. Os saves de progresso não são tocados.
+- **Placas AMD e Intel**: o PULSO reconhece a placa e avisa com honestidade o
+  que funciona e o que não funciona nela, em vez de prometer o que não entrega.
+- **Etiqueta de impacto** em cada opção: IMAGEM, FLUIDEZ, VRAM, CPU ou
+  SISTEMA, para ficar claro que mexer na nitidez não sobe o FPS.
+
+## 2.1
+- Mais estabilidade em PC apertado: quando falta memória ao preparar o quadro,
+  o PULSO libera memória e tenta de novo em vez de fechar.
+- O arquivo de log passou a ter limite de tamanho.
+
 ## 1.9
 - **Visual novo** do PULSO.
 - **Modos editáveis**: dá para ajustar cada modo e voltar ao padrão quando quiser.
