@@ -1,6 +1,6 @@
 {
-  "versao": "2.2",
-  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-2.2.exe",
-  "sha256": "02031df87cb117b9c1acaf0f8ec08ca1a09fe9c10fc2f38746e9ee8b5509c3c7",
-  "notas": "Versao 2.2: freio de memoria (quando a placa transborda e o PC fica sem memoria o PULSO libera textura antes de o jogo fechar -- uma missao que fechava com erro de placa agora so fica lenta), despejo de textura nas placas de 8 GB ou menos (as travadas de cena cheia foram a zero no nosso PC de teste), correcao de um travamento ao copiar textura, botoes NOVO JOGO e CONTINUAR na tela inicial, botao Resetar config do jogo (config suja do titulo custava 70-104 ms por quadro; limpa, 62 ms), avisos honestos para placas AMD e Intel e etiqueta de impacto em cada opcao."
+  "versao": "2.2.1",
+  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-2.2.1.exe",
+  "sha256": "a7111e14e301ff978596d679ac7eb102edfb3ad1c22d6665f1775a5d48152973",
+  "notas": "Correcao importante do 2.2: quem usou o botao Resetar config do jogo perdia a geracao de quadros sem aviso -- o reset apagava quatro ajustes do motor que a geracao de quadros precisa, e o jogo passava a pagar a memoria dela sem receber um unico quadro gerado. Se o FPS caiu depois do 2.2, atualize. Agora o proprio modo e dono desses quatro ajustes, entao nenhum reset os leva, e um ajuste antigo de um modo que voce desfez nao fica mais grudado."
 }

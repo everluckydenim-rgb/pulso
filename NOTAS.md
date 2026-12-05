@@ -6,6 +6,19 @@ clicar em **Atualizar**.
 
 ---
 
+## 2.2.1
+- **Correção importante do 2.2.** Quem usou o botão **Resetar config do jogo**
+  perdia a geração de quadros sem nenhum aviso. O reset apagava o arquivo de
+  ajustes do motor, e quatro ajustes que a geração de quadros precisa só
+  existiam ali. Resultado: o jogo continuava **reservando a memória** da
+  geração de quadros e **não recebia um único quadro gerado** — FPS pela
+  metade, sem nada na tela explicando. Se o seu FPS caiu depois do 2.2,
+  atualize.
+- Agora o **próprio modo é dono desses quatro ajustes**, então nenhum reset
+  leva eles embora.
+- Um ajuste antigo de um modo que você depois desfez **não fica mais grudado**
+  em todos os modos.
+
 ## 2.2
 - **Freio de memória**: quando a placa já transbordou para a memória do PC e o
   PC está no fim da memória dele, o PULSO libera textura na hora certa, antes
