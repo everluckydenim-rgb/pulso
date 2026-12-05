@@ -6,6 +6,19 @@ clicar em **Atualizar**.
 
 ---
 
+## 2.2.2
+- **O update agora troca o motor de verdade.** Até aqui o PULSO comparava o
+  motor que vinha no update com o que estava instalado **só pelo tamanho**. Dois
+  motores com o mesmo tamanho e conteúdo diferente passavam batido — foi o que
+  aconteceu aqui: 15.681.024 bytes nos dois, bytes diferentes, e o PULSO
+  **manteve o motor antigo**. Quem atualizava continuava rodando o motor velho e
+  as correções do update não valiam nada. Agora a conta é pelo **conteúdo**
+  (SHA-256), com um carimbo ao lado que também confere tamanho e data, para um
+  motor trocado por trás (antivírus, disco) ser pego também.
+- **Se o motor antigo estiver aberto, o PULSO fecha, limpa e põe o novo** — sem
+  perguntar. O caso comum não é um jogo aberto: é um motor que ficou pendurado
+  de uma sessão anterior.
+
 ## 2.2.1
 - **Correção importante do 2.2.** Quem usou o botão **Resetar config do jogo**
   perdia a geração de quadros sem nenhum aviso. O reset apagava o arquivo de

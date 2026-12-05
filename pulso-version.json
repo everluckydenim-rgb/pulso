@@ -1,6 +1,6 @@
 {
-  "versao": "2.2.1",
-  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-2.2.1.exe",
-  "sha256": "a7111e14e301ff978596d679ac7eb102edfb3ad1c22d6665f1775a5d48152973",
-  "notas": "Correcao importante do 2.2: quem usou o botao Resetar config do jogo perdia a geracao de quadros sem aviso -- o reset apagava quatro ajustes do motor que a geracao de quadros precisa, e o jogo passava a pagar a memoria dela sem receber um unico quadro gerado. Se o FPS caiu depois do 2.2, atualize. Agora o proprio modo e dono desses quatro ajustes, entao nenhum reset os leva, e um ajuste antigo de um modo que voce desfez nao fica mais grudado."
+  "versao": "2.2.2",
+  "download": "https://raw.githubusercontent.com/everluckydenim-rgb/pulso/main/PulsoLauncher-2.2.2.exe",
+  "sha256": "248f083a8f85a4c9ce3b6ce1a943a08de94802bb6117f806622a708263faf474",
+  "notas": "O update agora troca o motor de verdade. Ate aqui o PULSO comparava o motor novo com o instalado SO PELO TAMANHO, e dois motores de tamanho igual com conteudo diferente passavam batido: quem atualizava continuava rodando o motor antigo, e as correcoes do update nao valiam nada. Agora a conta e pelo conteudo (SHA-256), e se o motor antigo estiver aberto o PULSO fecha ele, limpa e poe o novo, sem perguntar nada. Traz tambem o 2.2.1: o botao Resetar config do jogo nao leva mais a geracao de quadros embora."
 }
