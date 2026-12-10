@@ -1,6 +1,6 @@
 {
-  "versao": "4.1.0",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/4.1.0/PulsoLauncher.exe",
-  "sha256": "79a3a5ad57141a50c14526723d34e00af77f9fdd6bf9cde9da9920e4ab3e6a8e",
-  "notas": "PULSO 4.1 -- MOTOR NOVO. Troca o motor por inteiro. MENOS TEXTURA FALTANDO: o motor novo toma o lugar do gerenciador de memoria do proprio jogo em vez de brigar com ele depois que encheu, que era de onde vinham objeto sumindo, carroceria esticada e bloco preto. SHADERS CORRIGIDOS A MAO: 86 deles, para os casos que nenhum tradutor converte certo, extraidos sozinhos na primeira abertura. O MENU E NOSSO: F1 abre, nas cores do PULSO, em portugues, e quando uma mudanca so vale reiniciando ele avisa e oferece reiniciar agora, so salvar ou desfazer. RESTAURAR TUDO no botao Y. Teclas: F1 ajustes, F3 painel, F4 linha de FPS; no controle, Select+Start abre o menu. O painel vem desligado. Seus saves nao sao tocados."
+  "versao": "4.6.2",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/4.6.2/PulsoLauncher.exe",
+  "sha256": "1bd1714eb029ea3b3e7c10e1fd9c596e744f2aad73a071e64895e10731e528ba",
+  "notas": "PULSO 4.6.2 -- MODOS REFEITOS: cada modo muda de verdade as opcoes graficas do jogo; DLSS volta a funcionar em todos os modos; resolucao sempre a do seu monitor; tela cheia por padrao. MEMORIA AJUSTADA A SUA PLACA, com aviso quando um modo passa dela. EDITAR O MODO mostra todas as opcoes do F1, em portugues, com explicacao. AMD: protecao contra queda do compilador do driver e correcao para RX 9000. NA PRIMEIRA ABERTURA, clique IMPORTAR e escolha o save mais recente para continuar de onde parou."
 }
