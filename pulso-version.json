@@ -1,6 +1,6 @@
 {
-  "versao": "4.6.2",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/4.6.2/PulsoLauncher.exe",
-  "sha256": "1bd1714eb029ea3b3e7c10e1fd9c596e744f2aad73a071e64895e10731e528ba",
-  "notas": "PULSO 4.6.2 -- MODOS REFEITOS: cada modo muda de verdade as opcoes graficas do jogo; DLSS volta a funcionar em todos os modos; resolucao sempre a do seu monitor; tela cheia por padrao. MEMORIA AJUSTADA A SUA PLACA, com aviso quando um modo passa dela. EDITAR O MODO mostra todas as opcoes do F1, em portugues, com explicacao. AMD: protecao contra queda do compilador do driver e correcao para RX 9000. NA PRIMEIRA ABERTURA, clique IMPORTAR e escolha o save mais recente para continuar de onde parou."
+  "versao": "4.6.3",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/4.6.3/PulsoLauncher.exe",
+  "sha256": "070b2942108768b9fa1e1a595744b9aaf5de99d33cd10947d63770d8ee3acbdc",
+  "notas": "PULSO 4.6.3 -- MOTOR NOVO: a placa recebe o trabalho aos poucos e as texturas ficam mais nitidas com DLSS. A MELHOR DO CRIADOR refeita: exatamente a configuracao que o criador jogou e aprovou (DLSS Equilibrado, nitidez 0,5, 60 quadros, sem ray tracing). NVIDIA: o PULSO confere o espaco de shaders da placa e pede administrador uma vez para ajustar, o que acaba com o jogo fechando sozinho depois de alguns minutos."
 }
