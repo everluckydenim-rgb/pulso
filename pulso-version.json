@@ -1,6 +1,6 @@
 {
-  "versao": "5.0.4",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.0.4/PulsoLauncher.exe",
-  "sha256": "6a6d0f5e8c5cd3ffda45b84ecb6adab5f2850e35a7ba58f090a1ab4e7bab903c",
-  "notas": "PULSO 5: launcher novo e motor novo. Menu F1 em portugues com perfis prontos, overlay de FPS, mods com chave liga/desliga, saves de outros launchers, Meu PC com Resolver tudo e envio de log com protocolo. Na primeira abertura o motor antigo sai e seus saves ficam. Na primeira partida os shaders sao aquecidos uma vez: espere terminar. Feche o jogo antes de atualizar."
+  "versao": "5.0.5",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.0.5/PulsoLauncher.exe",
+  "sha256": "4ce687025054d460cc2177049fa5e8a1d618356f442f68804aadb40ed51f9aca",
+  "notas": "PULSO 5: launcher novo e motor novo. Menu F1 em portugues com perfis prontos, overlay de FPS, mouse como o controle, mods com chave liga/desliga, saves de outros launchers, Meu PC com Resolver tudo e envio de log com protocolo. Na primeira abertura o motor antigo sai e seus saves ficam. Na primeira partida os shaders sao aquecidos uma vez: espere terminar. Feche o jogo antes de atualizar."
 }
