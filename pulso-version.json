@@ -1,6 +1,6 @@
 {
-  "versao": "5.0.7",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.0.7/PulsoLauncher.exe",
-  "sha256": "b29a0c66a86be59597983c2116c0584230835f3bc260cbabae94499073de1966",
-  "notas": "PULSO 5.0.7: passo a passo ao abrir o launcher (pasta do jogo, ajustes do PC, componentes, perfil e teclas), com o botao Nao exibir mais. O motor e o mesmo da 5.0.6: os shaders continuam valendo. Feche o jogo antes de atualizar."
+  "versao": "5.1.0",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.0/PulsoLauncher.exe",
+  "sha256": "1646cb5c80883e9b68edf32269c2ead1a17310d1e798d84dfb7508ace8782867",
+  "notas": "PULSO 5.1.0: correcoes para placas AMD, RTX 50, sombras, reflexos e mouse; perfis de controle (GTA IV, GTA RP, COD) e aviao no teclado. Na primeira partida os shaders sao preparados de novo, uma vez: espere terminar. Feche o jogo antes de atualizar."
 }
