@@ -1,6 +1,6 @@
 {
-  "versao": "5.1.2",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.2/PulsoLauncher.exe",
-  "sha256": "7ecfd1f9284b7a3c4eb7ce865a5138f67ec370fe426b1699f7de4df1e269ff12",
-  "notas": "PULSO 5.1.2: corrige a tela preta em placas AMD (RX 6000 e RX 7000) que apareceu na 5.1.1. Em AMD os shaders sao preparados de novo, uma vez: espere terminar. Em NVIDIA nada e recompilado. Feche o jogo antes de atualizar."
+  "versao": "5.1.3",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.3/PulsoLauncher.exe",
+  "sha256": "b3970a68212147cdf405f98ba8309b3c1d8007123bf2bd53b347897401be1e79",
+  "notas": "PULSO 5.1.3: chegou o DLSS 5 (renderizacao neural da NVIDIA) nas placas RTX: luz, pele e materiais mais realistas. Ligue na nova aba DLSS 5 do F1 ou aperte F2 no jogo para trocar o visual (A, B, C); ele pesa na placa, entao ajuste a resolucao e a intensidade na propria aba. O motor foi atualizado (VODKA 0.7.1): TODOS os PCs preparam os shaders de novo uma vez (20 a 40 min), espere terminar; enquanto isso a tela mostra dicas das teclas. Escolher um perfil agora volta as opcoes avancadas ao padrao. Feche o jogo antes de atualizar."
 }
