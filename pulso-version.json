@@ -1,6 +1,6 @@
 {
-  "versao": "5.1.3",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.3/PulsoLauncher.exe",
-  "sha256": "b3970a68212147cdf405f98ba8309b3c1d8007123bf2bd53b347897401be1e79",
-  "notas": "PULSO 5.1.3: chegou o DLSS 5 (renderizacao neural da NVIDIA) nas placas RTX: luz, pele e materiais mais realistas. Ligue na nova aba DLSS 5 do F1 ou aperte F2 no jogo para trocar o visual (A, B, C); ele pesa na placa, entao ajuste a resolucao e a intensidade na propria aba. O motor foi atualizado (VODKA 0.7.1): TODOS os PCs preparam os shaders de novo uma vez (20 a 40 min), espere terminar; enquanto isso a tela mostra dicas das teclas. Escolher um perfil agora volta as opcoes avancadas ao padrao. Feche o jogo antes de atualizar."
+  "versao": "5.1.4",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.4/PulsoLauncher.exe",
+  "sha256": "2ee0b8b2037b20215c5073270fb1571110a90b38db54d7e69719ecfec82508de",
+  "notas": "PULSO 5.1.4\n\n- PULSO Arena: mata-mata online com amigos e bots, com chat, voz e escolha de personagem. Liga e desliga na aba Arena do launcher; no jogo, a pe e fora de missao, aperte PgUp (controle: Select ou R1 + direcional para cima). Seus mods continuam ligados, mas ficam sem efeito dentro da partida.\n- Nova aba ATALHOS no F1: todas as teclas do PULSO, dos mods, do DLSS 5 e da Arena, no teclado e no controle.\n- Placas AMD (RX 6000/7000): ray tracing volta ao jeito da 5.1.2, para recuperar o FPS que caiu na 5.1.3.\n- Do VODKA 0.7.2, so o que nao mexe em shader: sincronizacao da placa e ray tracing mais seguros, memoria da placa, controles (teclas que ficavam presas depois do F1).\n- Carro: o F5 nao tira mais o acelerador (ele e a tecla do Protagonist Swap).\n- Simulacao da agua (F1 > AVANCADO) passa a valer so ao reiniciar o jogo: trocada com o jogo aberto, ela derrubava o jogo.\n- O launcher avisa quando o perfil Qualidade e escolhido numa placa de 8 GB ou menos.\n- Nao recompila shaders: o cache que voce ja tem continua valendo."
 }
