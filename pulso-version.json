@@ -1,6 +1,6 @@
 {
-  "versao": "5.1.1",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.1/PulsoLauncher.exe",
-  "sha256": "bbebd285bdcdef696d4a8f1b551bc2a4c077fedb8c445e0fd02b323fceb4c2dd",
-  "notas": "PULSO 5.1.1: cores vivas (F1 > IMAGEM) e imagem mais nitida; correcoes para placas AMD; aba PCs testados, para usar a configuracao de quem tem um PC igual; perfil de energia; memoria virtual e atualizacao corrigidas; fechar o launcher nao derruba mais o jogo. Em AMD os shaders sao preparados de novo, uma vez: espere terminar. Feche o jogo antes de atualizar."
+  "versao": "5.1.2",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.2/PulsoLauncher.exe",
+  "sha256": "7ecfd1f9284b7a3c4eb7ce865a5138f67ec370fe426b1699f7de4df1e269ff12",
+  "notas": "PULSO 5.1.2: corrige a tela preta em placas AMD (RX 6000 e RX 7000) que apareceu na 5.1.1. Em AMD os shaders sao preparados de novo, uma vez: espere terminar. Em NVIDIA nada e recompilado. Feche o jogo antes de atualizar."
 }
