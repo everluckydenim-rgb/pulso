@@ -1,6 +1,6 @@
 {
-  "versao": "5.1.5",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.5/PulsoLauncher.exe",
-  "sha256": "0b88a6f7b6700a2690396428ee8a35c84d6dbf64a27045d8a3b1eaa8b0cacb70",
-  "notas": "PULSO 5.1.5\n\n- PULSO Arena: agora da para digitar o apelido, o nome da sala, o codigo e o chat (antes as letras nao chegavam). No controle, A confirma e B volta.\n- O resto e igual a 5.1.4: o motor e o mesmo e nada de shader muda, entao nao recompila."
+  "versao": "5.1.6",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.6/PulsoLauncher.exe",
+  "sha256": "f081ef08c8e7a9e9fe591829b3487a2f0f2a30d6fddd085bb107934bc85911e3",
+  "notas": "PULSO 5.1.6\n\nPULSO Arena:\n- Granadas: R1 poe na mao a granada explosiva e L1 a de luz; R2 lanca. 2 no R1 e 1 no L1 por vida. Troque em Minha classe (Granada no R1 / Granada no L1); a classe fica salva e vale na hora.\n- Y tocado troca entre a arma principal e a secundaria (no teclado, 1 e 2); Y segurado entra no veiculo.\n- B: facada no inimigo colado em voce.\n- Perto de quem caiu, o L1 pega a arma do chao. Menos municao de inicio: busque a arma de quem caiu.\n- Modo foco desligado na partida. Partida comeca em 10 segundos.\n- Os figurantes do mapa (guardas armados que nao morriam) saem da area da partida.\n- Corrigido o travamento ao criar sala.\n\nNao recompila shaders."
 }
