@@ -1,6 +1,6 @@
 {
-  "versao": "5.1.9",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.9/PulsoLauncher.exe",
-  "sha256": "52c900eb197b6c658be0e7b1d138a5b5d7814bab077f83a0f715641470cfd4a1",
-  "notas": "PULSO 5.1.9: perfis revisados e ajustados ao seu PC, F1 AVANCADO em grupos, Ctrl+F para buscar opcoes, resolucao interna pede Enter para reiniciar, e Arena com nomes, camera de morte e mais personagens. Nao recompila shaders. Feche o jogo antes de atualizar."
+  "versao": "5.2.0",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.0/PulsoLauncher.exe",
+  "sha256": "3b612041b8bc89391a0f65c1736b53052d0fa7f5fba3442117f5f4d60dc6c32f",
+  "notas": "PULSO 5.2.0: processador e memoria revisados (base VODKA 0.7.3-0.7.5), carregamento dirigindo rapido, jogo que fechava ao abrir com antivirus, DLSS 5 a 25% e log com todas as travadas. Nao recompila shaders. Feche o jogo antes de atualizar."
 }
