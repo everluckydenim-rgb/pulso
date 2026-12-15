@@ -1,6 +1,6 @@
 {
-  "versao": "5.1.8",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.8/PulsoLauncher.exe",
-  "sha256": "0ca179998ff10e196ae88d5c1b55f5d5343d68effda8e7210e89fefd105715e5",
-  "notas": "PULSO 5.1.8\n\n- Placas AMD (RX): a economia de memoria de video volta a vir desligada. Ela evitava estourar a memoria, mas deixou o FPS mais baixo. Se o jogo travar ou fechar por falta de memoria, o launcher sugere ligar (Meu PC > Economia de memoria para AMD).\n- O resto e igual a 5.1.7. Nao recompila shaders."
+  "versao": "5.1.9",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.1.9/PulsoLauncher.exe",
+  "sha256": "52c900eb197b6c658be0e7b1d138a5b5d7814bab077f83a0f715641470cfd4a1",
+  "notas": "PULSO 5.1.9: perfis revisados e ajustados ao seu PC, F1 AVANCADO em grupos, Ctrl+F para buscar opcoes, resolucao interna pede Enter para reiniciar, e Arena com nomes, camera de morte e mais personagens. Nao recompila shaders. Feche o jogo antes de atualizar."
 }
