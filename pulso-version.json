@@ -1,6 +1,6 @@
 {
-  "versao": "5.2.0",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.0/PulsoLauncher.exe",
-  "sha256": "3b612041b8bc89391a0f65c1736b53052d0fa7f5fba3442117f5f4d60dc6c32f",
-  "notas": "PULSO 5.2.0: processador e memoria revisados (base VODKA 0.7.3-0.7.5), carregamento dirigindo rapido, jogo que fechava ao abrir com antivirus, DLSS 5 a 25% e log com todas as travadas. Nao recompila shaders. Feche o jogo antes de atualizar."
+  "versao": "5.2.1",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.1/PulsoLauncher.exe",
+  "sha256": "32300c0b9251033f60539ce39a9f470baeffa89030931d850bc6b1e641bd63be",
+  "notas": "PULSO 5.2.1: limite de 120 e Sem limite valendo, menos travada no meio do jogo, Resolucao base, perfis completos e explicacoes simples. Arena com servidor no Brasil, ping menor, quem fala na tela, amigos e times. Nao recompila shaders. Feche o jogo antes de atualizar."
 }
