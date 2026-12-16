@@ -1,6 +1,6 @@
 {
-  "versao": "5.2.1",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.1/PulsoLauncher.exe",
-  "sha256": "32300c0b9251033f60539ce39a9f470baeffa89030931d850bc6b1e641bd63be",
-  "notas": "PULSO 5.2.1: limite de 120 e Sem limite valendo, menos travada no meio do jogo, Resolucao base, perfis completos e explicacoes simples. Arena com servidor no Brasil, ping menor, quem fala na tela, amigos e times. Nao recompila shaders. Feche o jogo antes de atualizar."
+  "versao": "5.2.2",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.2/PulsoLauncher.exe",
+  "sha256": "2ef706e87301057a1c5dc542c6eeb26957edef3b562a6a52b9f0df4917114ea2",
+  "notas": "PULSO 5.2.2: novo perfil Equilibrado (DLSS Qualidade, texturas completas nas NVIDIA de 8 GB, distancia 80%, FPS sem limite), opcoes Modelo do DLSS e Pular video de abertura, PCs testados com ordenacao. Nao recompila shaders. Feche o jogo antes de atualizar."
 }
