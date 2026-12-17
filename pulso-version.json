@@ -1,6 +1,6 @@
 {
-  "versao": "5.2.2",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.2/PulsoLauncher.exe",
-  "sha256": "2ef706e87301057a1c5dc542c6eeb26957edef3b562a6a52b9f0df4917114ea2",
-  "notas": "PULSO 5.2.2: novo perfil Equilibrado (DLSS Qualidade, texturas completas nas NVIDIA de 8 GB, distancia 80%, FPS sem limite), opcoes Modelo do DLSS e Pular video de abertura, PCs testados com ordenacao. Nao recompila shaders. Feche o jogo antes de atualizar."
+  "versao": "5.2.3",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.3/PulsoLauncher.exe",
+  "sha256": "7873ed843816687e711bb29c9ed0023fafc0bbf95c95da2921e57e2770ea0098",
+  "notas": "PULSO 5.2.3: Arena com visual novo e mais leve, avisos discretos, F1 > CONTROLES em portugues, novo mod Radio Spotify, escolha da versao do Menyoo em Mods e protecao contra queda por erro de memoria dos mods. Nao recompila shaders. Feche o jogo antes de atualizar."
 }
