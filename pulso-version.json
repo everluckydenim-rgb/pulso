@@ -1,6 +1,6 @@
 {
-  "versao": "5.2.4",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.4/PulsoLauncher.exe",
-  "sha256": "7056dfd0d811580cad56f4b19d11fe4cecc8f16175595b4d5b755d98f696825b",
-  "notas": "PULSO 5.2.4: mais FPS quando o processador limita, menos travadas, menos memoria de video em placas de 8 a 10 GB, fim do travamento na abertura com o Menyoo DX12, F9 so do overlay, saves mais seguros e, em Meu PC, a opcao de desligar a Integridade de Memoria. Nao recompila shaders. Feche o jogo antes de atualizar."
+  "versao": "5.2.5",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.5/PulsoLauncher.exe",
+  "sha256": "46092139b41b21f39bda3567ed7248319e255bf65a17216a36a7ded8bd3638de",
+  "notas": "PULSO 5.2.5: novo PULSO TV (jogue na TV ou no celular com o Moonlight, com controle e sem driver) e o Cooperativo na Arena (ande pela cidade com ate 10 amigos, sala publica ou privada). Carona no carro ou barco do amigo nao cai mais quando a internet engasga, fim do chuvisco no escuro em placas sem ray tracing. Nao recompila shaders. Feche o jogo antes de atualizar."
 }
