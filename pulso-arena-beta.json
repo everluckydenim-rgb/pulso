@@ -1,7 +1,7 @@
 {
-    "versao":  7,
-    "zip":  "https://github.com/everluckydenim-rgb/pulso/releases/download/arena-7/arena.zip",
-    "sha256":  "669a1a037136d0627160b27abbd3cbba7873c591ab6e1c5b56707052b03c522b",
+    "versao":  9,
+    "zip":  "https://github.com/everluckydenim-rgb/pulso/releases/download/arena-9/arena.zip",
+    "sha256":  "1c9f5828b285796fd473ca5fdabc26f1b6503a0f0d180b6ae1e616e42c2741f9",
     "servidor":  "https://arena.zeloop.com.br",
     "udp":  "diversos-gta-server-arena.mbtz9k.easypanel.host"
 }
