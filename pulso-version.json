@@ -1,6 +1,6 @@
 {
-  "versao": "5.2.5",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.5/PulsoLauncher.exe",
-  "sha256": "46092139b41b21f39bda3567ed7248319e255bf65a17216a36a7ded8bd3638de",
-  "notas": "PULSO 5.2.5: novo PULSO TV (jogue na TV ou no celular com o Moonlight, com controle e sem driver) e o Cooperativo na Arena (ande pela cidade com ate 10 amigos, sala publica ou privada). Carona no carro ou barco do amigo nao cai mais quando a internet engasga, fim do chuvisco no escuro em placas sem ray tracing. Nao recompila shaders. Feche o jogo antes de atualizar."
+  "versao": "5.2.6",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.6/PulsoLauncher.exe",
+  "sha256": "f57b47030e38b46fb71c531a3d8faf76e4327ec4a40b130bc594613f80747c91",
+  "notas": "PULSO 5.2.6: na Arena a arma principal agora e separada por classe (Assalto so fuzil de assalto, e assim por diante). No Cooperativo as rodas do carro do amigo giram, ele nao some quando a internet engasga e nao anda aos pulos. A aba PULSO TV mostra todos os monitores. Nao recompila shaders. Feche o jogo antes de atualizar."
 }
