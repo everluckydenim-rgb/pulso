@@ -1,6 +1,6 @@
 {
-  "versao": "5.2.6",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.6/PulsoLauncher.exe",
-  "sha256": "f57b47030e38b46fb71c531a3d8faf76e4327ec4a40b130bc594613f80747c91",
-  "notas": "PULSO 5.2.6: na Arena a arma principal agora e separada por classe (Assalto so fuzil de assalto, e assim por diante). No Cooperativo as rodas do carro do amigo giram, ele nao some quando a internet engasga e nao anda aos pulos. A aba PULSO TV mostra todos os monitores. Nao recompila shaders. Feche o jogo antes de atualizar."
+  "versao": "5.2.7",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.7/PulsoLauncher.exe",
+  "sha256": "462282d53e820a7414dd277767afe5bd3316b65f384cc90caee15e11fa07ff59",
+  "notas": "PULSO 5.2.7: motor novo e mais rapido. AVISO: na primeira abertura o jogo prepara os shaders de novo (20 a 40 minutos, uma vez so, uns 20 GB livres). Recomendado deixar terminar; pode ser feito depois. Role com amigos refeito: movimento liso, roupas e carros personalizados iguais para todos, ate 4 pessoas. Som estereo para fones. Feche o jogo antes de atualizar."
 }
