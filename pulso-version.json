@@ -1,6 +1,8 @@
 {
-  "versao": "5.2.8",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.8/PulsoLauncher.exe",
-  "sha256": "9be7d428acf6efc0e6f364acf7689a5a4961edef7ca58ba7cc591c158450c0f0",
-  "notas": "PULSO 5.2.8: motor novo e mais rapido. AVISO: na primeira abertura o jogo prepara os shaders de novo (20 a 40 minutos, uma vez so, uns 20 GB livres). Recomendado deixar terminar; pode ser feito depois. Role com amigos refeito: movimento liso, roupas e carros personalizados iguais para todos, ate 4 pessoas, menu reorganizado. Som estereo para fones. Feche o jogo antes de atualizar."
+  "versao": "5.2.9",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.2.9/PulsoLauncher.exe",
+  "sha256": "f074a7a54341b7bfb17a99249b21cb6b5ab887286d7bd8692516af43d6ab8fe3",
+  "recompilar": true,
+  "aviso": "Recompilar obrigatorio: na primeira abertura o jogo prepara os shaders de novo (20 a 40 minutos, uma vez so). A atualizacao e opcional: se a 5.2.8 esta boa para voce, pode continuar nela.",
+  "notas": "PULSO 5.2.9 - RECOMPILAR OBRIGATORIO. Volta o motor da 5.2.6: dirigir fica liso de novo, sem as travadinhas e sem a rua demorando a aparecer. Na primeira abertura o jogo prepara os shaders de novo (20 a 40 minutos, uma vez so, uns 20 GB livres). A atualizacao e opcional: se a 5.2.8 esta boa para voce, pode continuar nela. Role com amigos igual ao da 5.2.8. Sai a opcao Som em estereo. Feche o jogo antes de atualizar."
 }
