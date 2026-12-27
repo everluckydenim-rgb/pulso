@@ -1,9 +1,8 @@
 {
-  "versao": "5.4.5",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.4.5/PulsoLauncher.exe",
-  "sha256": "d7d6154ec6750d7cc142eeb19a5c507c5e61c7ac5da2661d3a15ad9a51e006b6",
+  "versao": "5.4.6",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.4.6/PulsoLauncher.exe",
+  "sha256": "70af2b2049d52c2feed77cb828a82c6480eb382b9d2afa4d39913eca0cc8ca2a",
   "recompilar": false,
   "recompilar_amd": false,
-  "notas": "PULSO 5.4.5: corrige a travadinha constante ao dirigir. É uma correção, sai para todos. Não prepara os shaders de novo.",
-  "livre": true
+  "notas": "PULSO 5.4.6: Ultra realismo, com luz e sombra mais reais (F3 troca o nível). Não prepara os shaders de novo."
 }
