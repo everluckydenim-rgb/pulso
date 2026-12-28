@@ -1,8 +1,8 @@
 {
-  "versao": "5.4.8",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.4.8/PulsoLauncher.exe",
-  "sha256": "c440857d26bc21cb3bdfec3f56db42c54c09bb9114999e423b4ddf03792e9540",
+  "versao": "5.4.9",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.4.9/PulsoLauncher.exe",
+  "sha256": "1aaf6f4ab7726f96f0c70468f970d650e3c406bff27ac7fe32bf243cf77c2107",
   "recompilar": false,
   "recompilar_amd": false,
-  "notas": "PULSO 5.4.8: tela Jogar nova, perfil Qualidade cinematográfica com dicas para a sua placa, sol e sombras melhores, escolher em qual disco ficam os shaders e limpar a memória antes de jogar. Não refaz os shaders."
+  "notas": "PULSO 5.4.9: distância dinâmica desligada por padrão (carros e prédios param de surgir e sumir), DLSS 5 liga pelo grupo, menos pintinhas nas sombras e leitura do disco melhor em processadores de 13 a 16 threads. Não refaz os shaders."
 }
