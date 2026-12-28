@@ -1,8 +1,8 @@
 {
-  "versao": "5.4.7",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.4.7/PulsoLauncher.exe",
-  "sha256": "d89075843c54e932bdc820d715232975c58a77807c81a581cfccc393bf61cb2f",
+  "versao": "5.4.8",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.4.8/PulsoLauncher.exe",
+  "sha256": "c440857d26bc21cb3bdfec3f56db42c54c09bb9114999e423b4ddf03792e9540",
   "recompilar": false,
   "recompilar_amd": false,
-  "notas": "PULSO 5.4.7: corrige os brancos e clarões nas GTX 1650 e 1660 (só nessas placas os shaders são recompilados uma vez), o Ultra realismo não escurece mais as partes escuras, saem as manchas de luz perto de lâmpadas e o Menyoo vira o menu padrão."
+  "notas": "PULSO 5.4.8: tela Jogar nova, perfil Qualidade cinematográfica com dicas para a sua placa, sol e sombras melhores, escolher em qual disco ficam os shaders e limpar a memória antes de jogar. Não refaz os shaders."
 }
