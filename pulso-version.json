@@ -1,8 +1,8 @@
 {
-  "versao": "5.4.9",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.4.9/PulsoLauncher.exe",
-  "sha256": "1aaf6f4ab7726f96f0c70468f970d650e3c406bff27ac7fe32bf243cf77c2107",
+  "versao": "5.5.0",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.5.0/PulsoLauncher.exe",
+  "sha256": "be87f6b3ff21f2aab7a877ef21ca2a0b3cee7cee805c185aed41f7475ae44bda",
   "recompilar": false,
   "recompilar_amd": false,
-  "notas": "PULSO 5.4.9: distância dinâmica desligada por padrão (carros e prédios param de surgir e sumir), DLSS 5 liga pelo grupo, menos pintinhas nas sombras e leitura do disco melhor em processadores de 13 a 16 threads. Não refaz os shaders."
+  "notas": "PULSO 5.5.0: surfe grátis para todos e em português (Scroll Lock ou R1 + cima; mod Surfnida, por xultue), Arena no controle agora em L1 + cima, chuva corrigida por padrão e motor atualizado. O launcher reconhece a placa certa depois de uma troca. Não refaz os shaders."
 }
