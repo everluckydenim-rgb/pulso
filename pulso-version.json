@@ -1,8 +1,8 @@
 {
-  "versao": "5.5.0",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.5.0/PulsoLauncher.exe",
-  "sha256": "be87f6b3ff21f2aab7a877ef21ca2a0b3cee7cee805c185aed41f7475ae44bda",
+  "versao": "5.5.1",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.5.1/PulsoLauncher.exe",
+  "sha256": "7474b60606fc485b022cf92fbd8cf4d420dea9e6994704b89cbbd1ab9c68b64d",
   "recompilar": false,
   "recompilar_amd": false,
-  "notas": "PULSO 5.5.0: surfe grátis para todos e em português (Scroll Lock ou R1 + cima; mod Surfnida, por xultue), Arena no controle agora em L1 + cima, chuva corrigida por padrão e motor atualizado. O launcher reconhece a placa certa depois de uma troca. Não refaz os shaders."
+  "notas": "PULSO 5.5.1: PulsoSync. Você escolhe o piso de FPS e o PULSO ajusta o jogo durante a partida para não cair dele. Funciona em qualquer perfil e está sempre ligado no Equilibrado, que agora é montado para o seu PC. Não refaz os shaders. Ainda não disponível nas GTX 1650/1660 e RX 9000."
 }
