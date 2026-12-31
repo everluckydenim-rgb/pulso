@@ -1,8 +1,9 @@
 {
-  "versao": "5.5.1",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.5.1/PulsoLauncher.exe",
-  "sha256": "7474b60606fc485b022cf92fbd8cf4d420dea9e6994704b89cbbd1ab9c68b64d",
+  "versao": "5.5.2",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.5.2/PulsoLauncher.exe",
+  "sha256": "8f53195a2476d5b10b535ea3e8c479d6e21e5ca7518d87b510ec06d67411f973",
   "recompilar": false,
   "recompilar_amd": false,
-  "notas": "PULSO 5.5.1: PulsoSync. Você escolhe o piso de FPS e o PULSO ajusta o jogo durante a partida para não cair dele. Funciona em qualquer perfil e está sempre ligado no Equilibrado, que agora é montado para o seu PC. Não refaz os shaders. Ainda não disponível nas GTX 1650/1660 e RX 9000."
+  "livre": true,
+  "notas": "PULSO 5.5.2: Texturas reais. Ruas, prédios, objetos e pessoas com detalhe de fotos de verdade: baixe pela aba Texturas do launcher. O F3 liga a iluminação Vida real, a água limpa e o Ultra realismo de uma vez. PulsoSync corrigido e menos travadas. Não refaz os shaders. As texturas ainda não estão disponíveis nas GTX 1650/1660 e RX 9000."
 }
