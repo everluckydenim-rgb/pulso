@@ -1,0 +1,73 @@
+{
+ "formato": 1,
+ "versao": "1.0",
+ "novidades": "Primeira versão: chão, prédios, objetos e pessoas com detalhe de fotos de verdade.",
+ "pacotes": [
+  {
+   "id": "chao",
+   "nome": "Chão e ruas",
+   "sobre": "Asfalto, calçada, terra, pedra e grama.",
+   "versao": 1,
+   "tamanho": 640386040,
+   "pronto": 871901904,
+   "sha256": "ff78ee53d89b40535aed28d5626d4df95e3102ef8fe30c960b4b565de29fde04",
+   "arquivo": "https://github.com/everluckydenim-rgb/pulso/releases/download/texturas-1.0/texturas-chao-1.0.dif",
+   "conteudo": "84482d853e0a5c34580d596703b80151"
+  },
+  {
+   "id": "cidade",
+   "nome": "Prédios e cidade",
+   "sobre": "Paredes, telhados, tijolo, madeira e metal das construções.",
+   "versao": 1,
+   "tamanho": 306647489,
+   "pronto": 433394216,
+   "sha256": "916f6c967b86175c88d1f6ebe065f24552398e248b3467b40919e6a914eacd13",
+   "arquivo": "https://github.com/everluckydenim-rgb/pulso/releases/download/texturas-1.0/texturas-cidade-1.0.dif",
+   "conteudo": "4197f03d25a5d8a5756ef5d2875dbe5c"
+  },
+  {
+   "id": "interiores",
+   "nome": "Interiores",
+   "sobre": "Pisos, paredes e móveis por dentro.",
+   "versao": 1,
+   "tamanho": 60113250,
+   "pronto": 86794032,
+   "sha256": "4e8a3c56ae007e5e317a08f173b44c32913eb850be3c4fa0b0db1644b86f5c5c",
+   "arquivo": "https://github.com/everluckydenim-rgb/pulso/releases/download/texturas-1.0/texturas-interiores-1.0.dif",
+   "conteudo": "8384110109a67d85c58f93619434e749"
+  },
+  {
+   "id": "objetos",
+   "nome": "Objetos",
+   "sobre": "Cercas, caixas, bancos, armas e o que fica pela rua.",
+   "versao": 1,
+   "tamanho": 116505656,
+   "pronto": 152509736,
+   "sha256": "628a1b7bb73a43aeed60492291e3a708240cfc1b235a5933232d49c025c9b8c9",
+   "arquivo": "https://github.com/everluckydenim-rgb/pulso/releases/download/texturas-1.0/texturas-objetos-1.0.dif",
+   "conteudo": "c08566fff88b1867fdf04c7c34d96720"
+  },
+  {
+   "id": "pessoas",
+   "nome": "Pessoas",
+   "sobre": "Pele, rosto, mãos, braços, pernas e tecidos.",
+   "versao": 1,
+   "tamanho": 964538117,
+   "pronto": 1579737424,
+   "sha256": "1b200acd253a74edb7ac47a186c9f524da3f986afe80c684a1f6bf2994e888ab",
+   "arquivo": "https://github.com/everluckydenim-rgb/pulso/releases/download/texturas-1.0/texturas-pessoas-1.0.dif",
+   "conteudo": "9c3787c00436b48a12f9dfbce8c1bbd0"
+  },
+  {
+   "id": "veiculos",
+   "nome": "Veículos",
+   "sobre": "Bancos e tecidos dos veículos.",
+   "versao": 1,
+   "tamanho": 9783170,
+   "pronto": 11082288,
+   "sha256": "fcd31396d3d3abddb1f9093dc71c2a3c9d7b5df6e6b09c67877f970b6f314d99",
+   "arquivo": "https://github.com/everluckydenim-rgb/pulso/releases/download/texturas-1.0/texturas-veiculos-1.0.dif",
+   "conteudo": "d41b0d5cb94f4e89bfa9ef1aa7f849d0"
+  }
+ ]
+}
