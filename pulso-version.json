@@ -1,9 +1,9 @@
 {
-  "versao": "5.5.2",
-  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.5.2/PulsoLauncher.exe",
-  "sha256": "8f53195a2476d5b10b535ea3e8c479d6e21e5ca7518d87b510ec06d67411f973",
+  "versao": "5.5.3",
+  "download": "https://github.com/everluckydenim-rgb/pulso/releases/download/5.5.3/PulsoLauncher.exe",
+  "sha256": "82d052bd6c1a196fe614238126d8c51428a1d351be2b7483ab9b3ee505555c9f",
   "recompilar": false,
   "recompilar_amd": false,
   "livre": true,
-  "notas": "PULSO 5.5.2: Texturas reais. Ruas, prédios, objetos e pessoas com detalhe de fotos de verdade: baixe pela aba Texturas do launcher. O F3 liga a iluminação Vida real, a água limpa e o Ultra realismo de uma vez. PulsoSync corrigido e menos travadas. Não refaz os shaders. As texturas ainda não estão disponíveis nas GTX 1650/1660 e RX 9000."
+  "notas": "PULSO 5.5.3: Água limpa corrigida. Ela limpa aos poucos, cada água mantém a sua cor e só o Máximo fica transparente. O perfil Qualidade cinematográfica vem com o Ray Reconstruction ligado (RTX): mais bonito e mais pesado; para receber, escolha o perfil de novo. Não refaz os shaders. A correção da água ainda não está disponível nas GTX 1650/1660 e RX 9000."
 }
